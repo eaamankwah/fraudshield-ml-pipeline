@@ -478,24 +478,19 @@ streamlit run app_explainability.py
 
 ## Project Structure
 
-```
-fraud-detection/
-│
-├── creditcard.csv                        # Source dataset (not included — download from Kaggle)
-│
-├── fraud_detection.py                    # Baseline pipeline: feature engineering + XGBoost SPW + SHAP
-├── fraud_detection_enhanced.html         # Enhanced notebook: all 3 techniques + full comparison
-│
-├── app_explainability.py                 # Streamlit dashboard (5 tabs, 3 models, live controls)
-│
-├── requirements.txt                      # All Python dependencies with pinned minimum versions
-├── setup_env.sh                          # One-command environment creation and installation script
-│
-├── reports/
-│   ├── Fraud_Detection_Report_v3.docx    # Full academic report with dashboard appendix
-│   └── fraud_detection_dashboard_appendix.pdf  # Dashboard screenshots (Appendix A)
-│
-└── README.md                             # This file
+```text
+fraudshield-ml-pipeline/
+├── creditcard.csv                                               # Source dataset
+├── fraud_detection_enhanced2.py                                 # Main pipeline script
+├── fraud_detection_enhanced2.html                               # Rendered HTML report
+├── app_explainability.py                                        # Streamlit dashboard
+├── Fraud_Detection_Report.pdf                                   # Technical report
+├── about_data.pdf                                               # Dataset schema
+├── achitecture.png / fraud_detection_pipeline_architecture.svg  # Architecture diagrams
+├── confusion_matrices.png / technique_comparison.png            # Visualization plots
+├── requirements.txt                                             # Python dependencies
+├── setup_env.sh                                                 # Environment setup script
+└── README.md                                                    # Documentation
 ```
 
 ---
@@ -547,11 +542,17 @@ Place `creditcard.csv` in the project root directory.
 
 ## Usage
 
-### Run the baseline notebook pipeline
-
+### Run the pipeline
 ```bash
-python fraud_detection.py
+python fraud_detection_enhanced2.py
 ```
+Executes training, evaluation, and generates metrics/SHAP visuals.
+
+### Launch the Streamlit dashboard
+```bash
+streamlit run app_explainability.py
+```
+Starts the interactive dashboard locally.
 
 Outputs: confusion matrix, precision/recall/F1, cost optimisation table, SHAP plots.
 
@@ -591,6 +592,8 @@ Random Undersampling          Total cost = $20,680  (FP cost=$17,680, FN cost=$3
 ```
 
 ---
+
+A full write-up of the methodology, results framing, business value, and other considerations is available in [Fraud Detection Report](./Fraud_Detection_Report).
 
 ## Dependencies
 
