@@ -593,7 +593,7 @@ Random Undersampling          Total cost = $20,680  (FP cost=$17,680, FN cost=$3
 
 ---
 
-A full write-up of the methodology, results framing, business value, and other considerations is available in [Fraud Detection Report](./Fraud_Detection_Report).
+A full write-up of the methodology, results framing, business value, and other considerations is available in [Fraud Detection Report](./Fraud_Detection_Report.pdf).
 
 ## Dependencies
 
